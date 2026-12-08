@@ -1,0 +1,27 @@
+{
+  "name": "os2forms/os2forms_metadata",
+  "description": "OS2Forms metadata",
+  "type": "drupal-module",
+  "license": "EUPL-1.2",
+  "authors": [
+    {
+      "name": "Stanislav Kutasevits",
+      "email": "stan@bellcom.dk"
+    }
+  ],
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "repositories": {
+    "drupal": {
+      "type": "composer",
+      "url": "https://packages.drupal.org/8"
+    },
+    "assets": {
+      "type": "composer",
+      "url": "https://asset-packagist.org"
+    }
+  },
+  "require": {
+    "os2forms/os2forms": "^6.0"
+  }
+}
